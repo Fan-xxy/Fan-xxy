@@ -1,7 +1,7 @@
 <h1 align="center">xy</h1>
 
 <p align="center">
-  <strong>Security Researcher · Algorithm Apprentice · Agent Apprentice · Lover of Life</strong>
+  <strong>Security Researcher · Trending Apprentice · Lover of Life</strong>
 </p>
 
 <p align="center">
@@ -12,13 +12,11 @@
 
 ## About
 
-I love life, and the small things it's made of — music, long
-walks, travel, Podcasts. Introspective by nature: I read, I think, and I keep trying to
-become a little better.
+I love life, and the small things it's made of — music, travel, Podcasts. Introspective by nature: I read, I think, and I keep trying to become a little better.
 
 ## Snapshot
 - `Age`: 18
-- `Primary Domains`: Reading · Writing · Algorithms · Coding · Vulnerability Research
+- `Primary Domains`: Reading · Writing · Trending · Coding · Vulnerability Research
 - `Preferred Stacks`: Go · TypeScript · Rust
 - `Environment`: macOS · Linux
 
